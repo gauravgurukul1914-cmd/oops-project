@@ -6,10 +6,10 @@
 | :--- | :--- |
 | **Project Title** | Campus Esports Tournament Management System (Java OOP Application) |
 | **Student Name** | Gaurav Kumar |
-| **Roll Number** | [YOUR ROLL NUMBER] |
+| **Roll Number** | 426/25 |
 | **Program & Institution** | B.Tech in Computer Engineering, National Institute of Advanced Manufacturing Technology (NIAMT), Hatia, Ranchi |
-| **Course** | [COURSE NAME / CODE] |
-| **Faculty / Guide** | [PROFESSOR NAME] |
+| **Course** | B.TECH (OOPS) |
+| **Faculty / Guide** | Dr. Shalini Mahato |
 | **GitHub Repository** | `https://github.com/gauravgurukul1914-cmd/oops-project` |
 | **Submission Date** | December 2026 |
 
