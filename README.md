@@ -2,6 +2,11 @@
 
 A production-clean Java 21 / Spring Boot 4.2.0 Object-Oriented Programming (OOP) web application for managing campus esports tournaments, player/squad registrations, automated brackets, match scoring, and live strategy-computed leaderboards.
 
+> **Project Documentation:**
+> - **Academic Project Report (Markdown):** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md)
+> - **Print-Ready Report (PDF):** [docs/Campus_Esports_OOP_Project_Documentation.pdf](docs/Campus_Esports_OOP_Project_Documentation.pdf)
+> - **Architecture & SOLID Design Deep Dive:** [docs/DESIGN.md](docs/DESIGN.md)
+
 ---
 
 ## Key Features
